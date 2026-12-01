@@ -1,6 +1,6 @@
 {
   "name": "card-warriors-fan-arena",
-  "version": "0.25.0",
+  "version": "0.31.0",
   "private": true,
   "scripts": {
     "start": "node server.js",
@@ -21,7 +21,11 @@
     "tournament:balance": "node balance-test.js",
     "test:challenges": "node challenges-test.js",
     "test:tutorials": "node tutorials-test.js",
-    "test:tutorial-integration": "node tutorial-integration.js"
+    "test:tutorial-integration": "node tutorial-integration.js",
+    "test:retail": "node retail-test.js",
+    "test:retail-progression": "node retail-progression-test.js",
+    "test:pwa": "node pwa-test.js",
+    "test:deck-drafts": "node deck-drafts-test.js"
   },
   "engines": {
     "node": ">=22"

@@ -2,13 +2,13 @@
 // including the five SP cards, not the remaining draw pile or current battlefield.
 const E=require('./engine');
 const has=(c,g)=>c?.groups?.some(x=>x.toLowerCase()===g.toLowerCase());
-const all=(r,f)=>r.deck?.length===30&&r.deck.every(id=>f(E.by[id]));
+const all=(r,f)=>r.deck?.length>=25&&r.deck.length<=30&&r.deck.every(id=>f(E.by[id]));
 const fighters=(r,g)=>all(r,c=>c.type==='Event'||has(c,g));
-const contains=(r,g)=>r.deck?.length===30&&r.deck.some(id=>has(E.by[id],g));
+const contains=(r,g)=>r.deck?.length>=25&&r.deck.length<=30&&r.deck.some(id=>has(E.by[id],g));
 const lethal=(r,g)=>r.finisher?.player===r.i&&has(E.by[r.finisher.cardId],g);
 const definitions={
  goku:{name:'Son Goku',description:'Win with a Goku card anywhere in your starting deck, including SP.',test:r=>contains(r,'Goku')},
- gokuFinish:{name:'Kamehameha finish',description:'Win by dealing the final LP damage with a Goku attack (including piercing damage).',test:r=>lethal(r,'Goku')},
+ gokuFinish:{name:'Kamehameha finish',description:'Win by dealing the final LP damage with a Goku attack.',test:r=>lethal(r,'Goku')},
  android:{name:'Red Ribbon army',description:'Win using only Android fighters in both main and SP decks. Events are unrestricted.',test:r=>fighters(r,'Android')},
  saiyan:{name:'Saiyan pride',description:'Win using only Saiyan fighters in both main and SP decks. Events are unrestricted.',test:r=>fighters(r,'Saiyan')},
  low:{name:'Small but mighty',description:'Win with every card in your starting deck, including events and SP, costing 4 energy or less (printed cost).',test:r=>all(r,c=>c.energy_cost<=4)},

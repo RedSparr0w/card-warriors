@@ -1,0 +1,167 @@
+/* Dedicated touch arena. Keep desktop card layout intact. */
+.tactical-face,.mobile-info,.mobile-battle-back,.mobile-battle-menu{display:none}
+.battle-full-face{display:contents}
+#battle.mobile-arena{--arena-ink:#0a1524;--arena-line:#3d526b;--arena-gold:#ffd07d;--arena-blue:#8ee1ff;--arena-red:#ff9f91;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);background:var(--arena-ink)}
+.mobile-arena .battle-top{flex:0 0 auto;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:6px;padding:3px 6px;min-height:44px;position:relative;z-index:30;background:#0b1625;border-bottom:1px solid #8f693d}
+.mobile-arena .battle-brand{display:none}
+.mobile-arena .mobile-battle-back,.mobile-arena .mobile-battle-menu{display:grid;place-items:center;min-width:40px;height:40px;padding:0;font-size:21px;border-radius:8px;background:#18283d;border:1px solid #435972}
+.mobile-arena .turn-title{font-size:13px;letter-spacing:.6px;line-height:1.2;text-align:center;overflow-wrap:anywhere}
+.mobile-arena .battle-controls{display:none;position:absolute;top:100%;right:5px;flex-direction:column;align-items:stretch;width:172px;padding:7px;margin:0;gap:5px;background:#13243a;border:1px solid #62758b;border-radius:8px;box-shadow:0 9px 24px #000b}
+.mobile-arena .battle-top.menu-open .battle-controls{display:flex}
+.mobile-arena .battle-controls button{font-size:14px;min-height:44px;padding:8px 12px;text-align:left}
+.mobile-arena .battle-controls button[hidden]{display:none!important}
+.in-battle #battle.mobile-arena .battle-stage{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(106px,1fr) auto minmax(106px,1fr) auto clamp(148px,26dvh,224px);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;min-height:0;gap:0;background-color:#102235}
+.mobile-arena .battle-stage:before{opacity:.35}
+.mobile-arena .hud{background:#102238f2;border:0;min-width:0}
+.mobile-arena .enemy-hud{border-bottom:1px solid #80534f;background:linear-gradient(90deg,#3b2630,#172738)}
+.mobile-arena .self-hud{border-top:1px solid #3c799b;background:linear-gradient(90deg,#12344b,#142438)}
+.mobile-arena .hud .player{display:grid;grid-template-columns:30px minmax(0,1fr) minmax(62px,.52fr) auto;grid-template-rows:auto auto;gap:3px 7px;padding:5px 8px;max-width:none;align-items:center;position:relative}
+.mobile-arena .portrait{grid-column:1;grid-row:1;width:30px;height:30px;border:2px solid #ccad76;font-size:15px;box-shadow:none}
+.mobile-arena .identity{grid-column:2;grid-row:1;min-width:0}
+.mobile-arena .identity b{display:block;font-size:11px;line-height:13px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.mobile-arena .life-track{height:18px;border-radius:4px;transform:none}
+.mobile-arena .life-track span{font-size:12px;line-height:16px;letter-spacing:0;font-variant-numeric:tabular-nums}
+.mobile-arena .ki{grid-column:3;grid-row:1;min-width:0;align-self:center}
+.mobile-arena .ki small{display:block;color:#a9c5df;font-size:9px;line-height:12px;letter-spacing:.5px}
+.mobile-arena .ki small b{display:block;font-size:19px;line-height:20px;color:#8ee1ff;letter-spacing:0}
+.mobile-arena .ki .orbs{display:none}
+.mobile-arena .bank{grid-column:4;grid-row:1;display:grid;grid-template-columns:auto auto;gap:0 5px;max-width:none;align-items:center}
+.mobile-arena .bank small{font-size:9px;letter-spacing:0}.mobile-arena .bank strong{font-size:18px;line-height:20px}
+.mobile-arena .bank button{grid-column:1/-1;min-height:30px;padding:3px 6px;color:#ffe09c;border-color:#ae8145;font-size:11px}
+.mobile-arena .bank button:disabled{display:none}
+.mobile-arena .symbols{grid-row:2;grid-column:1/3;display:flex;align-items:center;gap:6px;min-width:0}
+.mobile-arena .symbols span{font-size:12px;gap:3px;white-space:nowrap}.mobile-arena .symbols img{width:16px;height:16px}
+.mobile-arena .piles{grid-row:2;grid-column:3/5;display:flex;justify-content:flex-end;align-items:center;gap:5px;white-space:nowrap;min-width:0}
+.mobile-arena .piles span{font-size:9px;letter-spacing:0}.mobile-arena .piles b{font-size:11px}.mobile-arena .piles button{font-size:10px;min-height:26px;padding:3px 5px;border-radius:5px}.mobile-arena .hidden-hand{display:none}
+.mobile-arena .hud .leader-target-button{grid-column:1/-1;grid-row:3;min-height:35px;font-size:13px;padding:6px}
+.mobile-arena .field-wrap{display:flex;flex-direction:column;justify-content:stretch;padding:4px 6px;gap:3px;min-height:0;overflow:visible}
+.mobile-arena .enemy-zone{background:linear-gradient(180deg,#683b3c55,#41282d2b)}.mobile-arena .own-zone{background:linear-gradient(180deg,#21496c4d,#14324b99)}
+.mobile-arena .zone-label{display:block;position:static;writing-mode:horizontal-tb;transform:none;font-size:9px;letter-spacing:1.2px;line-height:11px;color:#e6afaa;flex:none;text-align:left;padding:0 2px}
+.mobile-arena .own-zone .zone-label{color:#98d7f3}
+.mobile-arena .field{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(43px,1fr));gap:4px;flex:1;width:100%;min-height:0;container-type:normal;align-items:stretch;overflow:visible;padding:0;background:none}
+.mobile-arena .field .slot{height:100%;min-height:0;border-radius:7px;background:#0b192b6e;border:1px solid #a6c9e52c;overflow:visible}
+.mobile-arena .slot-mark{font-size:16px;opacity:.3;color:#96b8d3}
+.mobile-arena .field .battle-card,.mobile-arena .field .battle-card.has-guard{width:100%;height:100%;max-width:none;min-height:0;display:block;position:relative;border-radius:6px;background:linear-gradient(115deg,#25384a,#142435);border:1px solid #647d924d;box-shadow:none;align-self:stretch;overflow:hidden}
+.mobile-arena .field .battle-card.has-guard{border:1px solid #58ceff;box-shadow:inset 0 0 12px #47c6ff30}
+.mobile-arena .field .battle-card.selected,.mobile-arena .field .battle-card.replace{outline:2px solid #ffcf65;outline-offset:-2px;background:linear-gradient(115deg,#574326,#24364a)}
+.mobile-arena .field .battle-card .card-hit{width:100%;height:100%;min-height:0;display:block;padding:0;border:0;overflow:hidden;box-shadow:none;background:transparent;text-align:left}
+.mobile-arena .field .battle-card .card-hit:disabled{opacity:1}
+.mobile-arena .field .battle-full-face{display:none}
+.mobile-arena .tactical-face{display:grid;grid-template-columns:clamp(23px,8.3vw,36px) minmax(0,1fr);width:100%;height:100%;min-height:0;align-items:stretch;gap:4px;padding:3px;box-sizing:border-box}
+.mobile-arena .tactical-art{position:relative;min-height:0;border-radius:4px;overflow:hidden;background:#0a1524;border:1px solid #8499ac55}
+.mobile-arena .tactical-art>img:first-child{width:100%;height:100%;object-fit:cover;object-position:center 24%;display:block}
+.mobile-arena .tactical-art .tactical-symbol{position:absolute;bottom:1px;left:1px;width:13px;height:13px;object-fit:contain}
+.mobile-arena .tactical-cost{position:absolute;top:0;left:0;font-size:10px;line-height:14px;min-width:14px;text-align:center;background:#f0c46b;color:#24170b;font-weight:950;border-radius:0 0 5px 0}
+.mobile-arena .tactical-copy{min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px;padding-right:0;line-height:1.05;overflow:hidden}
+.mobile-arena .tactical-name{display:block;min-width:0;padding-right:23px;font-size:11px;font-weight:850;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#fff1dc}
+.mobile-arena .tactical-stats{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:12px;font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mobile-arena .tactical-atk{color:#c6c4ff}.mobile-arena .tactical-hp{color:#ffad9d}
+.mobile-arena .tactical-state{display:flex;align-items:center;gap:3px;min-width:0;color:#9eb2c7;font-size:8px;font-weight:900;white-space:nowrap;line-height:10px}
+.mobile-arena .tactical-state>span:first-child{color:#ffda88}.mobile-arena .resting .tactical-state>span:first-child{color:#a7bdd1}.mobile-arena .tactical-icons{min-width:0;display:flex;gap:2px;align-items:center;flex-wrap:wrap;overflow:hidden;max-height:12px}.mobile-arena .tactical-icons img{width:12px;height:12px;object-fit:contain;flex:none}.mobile-arena .tactical-icons>span{color:#ffd174;font-size:10px}
+.mobile-arena .field .battle-card .info{position:absolute;right:0;top:0;bottom:auto;width:26px;height:26px;min-height:26px;margin:0;padding:0;border:0;border-radius:0 5px 0 7px;background:#102237d9;z-index:3;font-size:17px;color:#d1e3f5;line-height:1;display:grid;place-items:center}
+.mobile-arena .field .battle-card .info:after{content:'';position:absolute;inset:-4px -2px -4px -3px}
+.mobile-arena .desktop-info{display:none}.mobile-arena .mobile-info{display:inline}
+.mobile-arena .mid{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px;min-height:39px;max-height:none;padding:4px 7px;overflow:visible;align-items:center;background:#182435;border-top:1px solid #997044;border-bottom:1px solid #997044}
+.mobile-arena .turn-chip{font-size:9px;letter-spacing:.4px;white-space:nowrap;margin:0}
+.mobile-arena #hint{font-size:11px;line-height:1.25;min-width:0;overflow-wrap:anywhere;color:#d6e5f3;text-align:left}
+.mobile-arena #leader{font-size:11px;min-height:34px;padding:5px 7px;margin:0;border-radius:7px;max-width:94px;white-space:normal;line-height:1.1}
+.mobile-arena #leader:not(:disabled){background:#eeb658;color:#18130b;border-color:#ffda8c}
+.mobile-arena .battle-stage.targeting .mid{grid-template-columns:1fr;min-height:0;padding:6px 8px;gap:2px;background:#332b22}
+.mobile-arena .battle-stage.targeting .turn-chip{display:none}
+.mobile-arena .target-effect{display:flex;flex-wrap:nowrap;gap:6px;min-width:0;padding:0;align-items:center}
+.mobile-arena .target-effect .effect-instruction{min-width:0;flex:1 1 0;display:block}
+.mobile-arena .target-effect .effect-source{display:flex;min-width:0;gap:4px;margin-bottom:3px}.mobile-arena .target-effect .effect-source img{display:none}.mobile-arena .target-effect .effect-source small{display:none}.mobile-arena .target-effect .effect-source b{font-size:10px;color:#ffcb80}
+.mobile-arena .target-effect .effect-text strong{font-size:11px}.mobile-arena .target-effect .effect-text p{font-size:10px;max-height:36px;overflow:auto;margin:2px 0 0}
+.mobile-arena .target-hint{flex:0 0 71px;display:flex;flex-direction:column;align-items:center;text-align:center;font-size:9px;line-height:1.2}.mobile-arena .target-hint small{display:none}.mobile-arena .target-hint button{min-height:30px;margin:0;font-size:11px}
+.mobile-arena .hand-zone{position:relative;min-height:0;padding:5px 6px max(5px,env(safe-area-inset-bottom));gap:4px;background:#0b1625;display:flex;flex-direction:column;border-top:1px solid #4b7897;overflow:hidden}
+.mobile-arena .hand-heading{order:3;display:flex;flex:0 0 auto;align-items:center;gap:4px;padding:3px 0 0;border-top:1px solid #273b50;letter-spacing:0;min-height:42px}
+.mobile-arena .hand-heading>strong{font-size:10px;line-height:12px;color:#b8cce1;white-space:nowrap}.mobile-arena .hand-tools{display:flex;gap:4px;align-items:center;margin-left:auto}
+.mobile-arena .hand-tools button{min-height:42px;font-size:12px;line-height:1.1;padding:5px 8px;border-radius:7px;white-space:nowrap;letter-spacing:0}
+.mobile-arena .hand-tools #end{min-width:82px;font-weight:950;background:linear-gradient(120deg,#ffe09a,#ffa332);color:#221409;border-color:#ffb34e}.mobile-arena .hand-tools #end:disabled{background:#24364a;border-color:#354b63;color:#8da4bc;opacity:1}
+.mobile-arena .hand{order:2;flex:1;min-height:0;container-type:size;display:flex;gap:6px;align-items:center;justify-content:safe center;overflow-x:auto;overflow-y:hidden;padding:2px 2px 4px;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#627e99 #122238;touch-action:pan-x}
+.mobile-arena .hand .battle-card,.mobile-arena .hand .battle-card.has-guard{flex:0 0 clamp(49px,calc((100cqh - 28px)*.697),114px);width:clamp(49px,calc((100cqh - 28px)*.697),114px);height:auto;min-height:0;max-width:none;display:flex;justify-content:center;align-self:center;overflow:hidden;padding:0}
+.mobile-arena .hand .battle-card .card-hit{display:flex;min-height:0;width:100%;padding:0;gap:1px;overflow:hidden;box-shadow:none;border:0;align-items:center}
+.mobile-arena .hand .battle-card .cw-face{width:100%!important;max-width:none!important;height:auto!important;flex:none;aspect-ratio:697/1000;filter:none}
+.mobile-arena .hand .battle-card .card-status-strip{height:12px;min-height:12px;gap:2px;overflow:hidden}.mobile-arena .hand .card-status-strip:empty{display:none}
+.mobile-arena .hand .status-chip{height:12px;padding:0 2px;min-width:0;font-size:8px}.mobile-arena .hand .status-chip img{height:10px;width:10px}
+.mobile-arena .hand .battle-card-label{display:none}.mobile-arena .hand .card-action{display:block;max-width:100%;width:100%;font-size:10px;line-height:14px;min-height:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;color:#a9bdd0;background:#1d2c3d;border-radius:3px}
+.mobile-arena .hand .battle-card.available .card-action{background:#24503e;color:#baf6d3;font-weight:900}.mobile-arena .hand .battle-card.replace .card-action{background:#704e24;color:#ffe2a5}
+.mobile-arena .hand .battle-card .info{display:none}
+.mobile-arena .choice.opening{order:1;position:static;transform:none;max-width:none;width:100%;padding:3px 5px;gap:6px;background:#1b2b40;border:1px solid #58718b;border-radius:6px;box-shadow:none;margin:0;min-height:32px;flex:none;font-size:10px;line-height:1.2;justify-content:space-between}
+.mobile-arena .choice.opening button{min-height:32px;white-space:nowrap;font-size:12px;padding:4px 8px}
+.mobile-arena .hand-zone:has(#mulligan:not([hidden])) .hand .battle-card{flex-basis:clamp(42px,calc((100cqh - 21px)*.697),94px);width:clamp(42px,calc((100cqh - 21px)*.697),94px)}
+.mobile-arena .hand-zone:has(#mulligan:not([hidden])) .hand .card-status-strip{display:none}
+.mobile-arena .tutorial-guide{padding:5px 8px;max-height:89px;flex:none;overflow:auto}.mobile-arena .tutorial-guide p{font-size:11px;line-height:1.25}.mobile-arena .tutorial-guide strong{font-size:12px;line-height:1.2;margin:2px 0}.mobile-arena .guide-head button{min-height:25px}
+.mobile-arena #logpanel{position:fixed;top:calc(env(safe-area-inset-top,0px) + 48px);bottom:calc(env(safe-area-inset-bottom,0px) + 5px);left:6px;right:6px;width:auto;max-width:none;overflow:auto;z-index:35;border-radius:8px;background:#0e1b2df7;padding:10px}.mobile-arena #logpanel .bar{position:sticky;top:0;background:#0e1b2d;z-index:1}.mobile-arena #logpanel .bar button{min-height:40px}
+.mobile-arena .result{position:fixed;inset:0;z-index:40;padding:18px;overflow:auto}
+.mobile-arena .choice.overlay{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(620px,calc(100vw - 14px));max-width:none;max-height:calc(100dvh - 20px);padding:12px;z-index:40;overflow:auto}
+.mobile-arena .choice.overlay .card-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mobile-arena .choice.overlay button{min-height:42px}
+.mobile-arena .waiting{min-height:44px;padding:7px;font-size:12px}
+/* Short portrait: compact, but never collapse a field card to an illegible strip. */
+@media (orientation:portrait) and (max-height:720px){
+ .in-battle #battle.mobile-arena .battle-stage{grid-template-rows:auto minmax(104px,1fr) auto minmax(104px,1fr) auto clamp(142px,24dvh,174px)}
+ .mobile-arena .field-wrap{padding:3px 5px;gap:2px}.mobile-arena .zone-label{font-size:8px;line-height:10px}
+ .mobile-arena .tactical-copy{gap:1px}.mobile-arena .tactical-name{font-size:10px}.mobile-arena .tactical-stats{font-size:10px;line-height:11px}.mobile-arena .tactical-state{font-size:7px;line-height:9px}.mobile-arena .tactical-icons img{width:10px;height:10px}
+ .mobile-arena .hud .player{padding:4px 6px;gap:2px 5px}.mobile-arena .hand-tools button{min-height:39px;padding:5px 6px;font-size:11px}.mobile-arena .hand-tools #end{min-width:74px}
+ .mobile-arena:has(.tutorial-guide:not([hidden])) .battle-stage{grid-template-rows:auto minmax(104px,1fr) auto minmax(104px,1fr) auto 140px}
+}
+/* Landscape: hand moves to a separate rail; six field slots stay in view. */
+@media (orientation:landscape) and (max-height:540px){
+ .in-battle #battle.mobile-arena .battle-stage{grid-template-columns:minmax(0,1fr) clamp(145px,25vw,235px);grid-template-rows:auto minmax(76px,1fr) auto minmax(76px,1fr) auto;overflow:auto}
+ .mobile-arena .enemy-hud{grid-area:1/1}.mobile-arena .enemy-zone{grid-area:2/1}.mobile-arena .mid{grid-area:3/1}.mobile-arena .own-zone{grid-area:4/1}.mobile-arena .self-hud{grid-area:5/1}.mobile-arena .hand-zone{grid-area:1/2/6/3;border-top:0;border-left:1px solid #4b7897;padding:5px;min-height:0}
+ .mobile-arena .battle-top{min-height:36px;grid-template-columns:36px minmax(0,1fr) 36px;padding:2px 5px}.mobile-arena .mobile-battle-back,.mobile-arena .mobile-battle-menu{width:34px;min-width:34px;height:34px;font-size:18px}
+ .mobile-arena .hud .player{grid-template-columns:26px minmax(0,1fr) auto auto;gap:2px 7px;padding:3px 6px}.mobile-arena .portrait{width:26px;height:26px}.mobile-arena .identity b{font-size:10px;line-height:11px}.mobile-arena .life-track{height:15px}.mobile-arena .life-track span{line-height:13px;font-size:11px}.mobile-arena .ki small b{font-size:16px;line-height:17px}.mobile-arena .bank strong{font-size:15px}.mobile-arena .piles button{min-height:22px}.mobile-arena .symbols img{width:13px;height:13px}
+ .mobile-arena .field{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:3px}.mobile-arena .field-wrap{padding:2px 5px;gap:1px}.mobile-arena .zone-label{display:none}
+ .mobile-arena .tactical-face{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(18px,1fr) auto;gap:1px;padding:2px}.mobile-arena .tactical-art{min-height:18px}.mobile-arena .tactical-art>img:first-child{object-position:center 23%}.mobile-arena .tactical-art .tactical-symbol{width:11px;height:11px}.mobile-arena .tactical-copy{gap:1px;overflow:visible;justify-content:flex-start}.mobile-arena .tactical-name{font-size:9px;padding:0}.mobile-arena .tactical-stats{flex-direction:column;font-size:10px;line-height:11px}.mobile-arena .tactical-state{font-size:7px;line-height:9px;gap:2px}.mobile-arena .tactical-icons img{width:10px;height:10px}.mobile-arena .tactical-icons{max-height:10px}
+ .mobile-arena .field .battle-card .info{width:26px;height:26px;min-height:26px;background:#0a1626e8}
+ .mobile-arena .mid{min-height:32px;padding:2px 5px;gap:4px}.mobile-arena #hint{font-size:10px}.mobile-arena #leader{min-height:30px;font-size:10px}
+ .mobile-arena .hand-heading{flex-direction:column;align-items:stretch;gap:3px;min-height:0}.mobile-arena .hand-tools{display:grid;grid-template-columns:1fr 1fr;margin:0;gap:3px}.mobile-arena .hand-tools #end{grid-column:1/-1;min-height:38px}.mobile-arena .hand-tools button{min-height:30px;font-size:11px;padding:3px}
+ .mobile-arena .hand{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:max-content;align-content:start;align-items:start;overflow-y:auto;overflow-x:hidden;container-type:normal;touch-action:pan-y;gap:5px;padding:3px}
+ .mobile-arena .hand .battle-card,.mobile-arena .hand .battle-card.has-guard,.mobile-arena .hand-zone:has(#mulligan:not([hidden])) .hand .battle-card{width:100%;max-width:none;align-self:start}.mobile-arena .hand .card-action{font-size:9px}
+ .mobile-arena .choice.opening{flex-direction:column;align-items:stretch;font-size:9px}.mobile-arena .choice.opening button{min-height:30px}
+ .mobile-arena .tutorial-guide{max-height:57px;padding:3px 7px}.mobile-arena .guide-head{font-size:9px}.mobile-arena .guide-head button{min-height:22px}.mobile-arena .tutorial-guide p{font-size:10px}
+ .mobile-arena .choice.overlay .card-choices{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){.mobile-arena .battle-card{transition:none}}
+/* A separately scrolling combat area keeps the hand and turn controls anchored. */
+.combat-board{display:contents}
+.in-battle #battle.mobile-arena .battle-stage{grid-template-rows:minmax(0,1fr) clamp(167px,28dvh,238px);overflow:hidden}
+.mobile-arena .combat-board{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(112px,1fr) auto minmax(112px,1fr) auto;min-height:0;min-width:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#526a80 transparent}
+.mobile-arena .field .tactical-name{padding-right:0}
+.mobile-arena .field .battle-card .info{top:50%;transform:translateY(-50%);width:28px;height:30px;min-height:30px;border-radius:5px 0 0 5px}
+.mobile-arena .field .tactical-stats{padding-right:25px}
+.mobile-arena .field .tactical-stats b{font-size:10px}
+.mobile-arena .field .tactical-state{max-width:100%}
+.mobile-arena .hand .battle-card-label{display:block;width:100%;max-width:100%;font-size:10px;line-height:12px;padding:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#e8edf2}
+.mobile-arena .hand .battle-card,.mobile-arena .hand .battle-card.has-guard{width:clamp(56px,calc((100cqh - 39px)*.697),114px);flex-basis:clamp(56px,calc((100cqh - 39px)*.697),114px)}
+.mobile-arena .hand-zone:has(#mulligan:not([hidden])) .hand .battle-card-label{display:none}
+.mobile-arena .hud .player:has(.bank button:not(:disabled)){grid-template-columns:30px minmax(0,1fr) minmax(62px,.52fr) minmax(58px,auto);gap:3px 6px}
+.mobile-arena .hud .bank button:not(:disabled){position:absolute;right:7px;bottom:4px;min-height:28px;width:54px;padding:3px;font-size:11px}
+.mobile-arena .self-hud .piles>span:nth-child(2){display:none}
+.mobile-arena .hud .player:has(.bank button:not(:disabled)) .piles{padding-right:58px}
+.mobile-arena .self-hud .piles{gap:5px}
+@media(orientation:portrait) and (max-height:720px){
+ .in-battle #battle.mobile-arena .battle-stage{grid-template-rows:minmax(0,1fr) clamp(172px,28dvh,188px)}
+ .mobile-arena .combat-board{grid-template-rows:auto minmax(104px,1fr) auto minmax(104px,1fr) auto}
+ .in-battle #battle.mobile-arena:has(.tutorial-guide:not([hidden])) .battle-stage{grid-template-rows:minmax(0,1fr) 160px}
+ .mobile-arena .hand .battle-card-label{font-size:9px;line-height:11px}
+ .mobile-arena .field .tactical-stats b{font-size:10px}
+}
+@media(orientation:landscape) and (max-height:540px){
+ .in-battle #battle.mobile-arena .battle-stage{grid-template-columns:minmax(0,1fr) clamp(145px,25vw,235px);grid-template-rows:minmax(0,1fr)}
+ .mobile-arena .combat-board{grid-area:1/1;grid-template-rows:auto minmax(76px,1fr) auto minmax(76px,1fr) auto}
+ .mobile-arena .hand-zone{grid-area:1/2;min-height:0}
+ .mobile-arena .field .battle-card .info{top:0;transform:none;width:26px;height:26px;min-height:26px}
+ .mobile-arena .field .tactical-stats{padding-right:0}
+ .mobile-arena .hud .player:has(.bank button:not(:disabled)){grid-template-columns:26px minmax(0,1fr) auto minmax(58px,auto)}
+ .mobile-arena .hand .battle-card,.mobile-arena .hand .battle-card.has-guard{width:100%;flex-basis:auto}
+ .mobile-arena .hud .bank button:not(:disabled){min-height:24px;bottom:3px}
+}
+@media (orientation:portrait) and (max-height:720px){
+ .mobile-arena .tactical-face{padding:2px;gap:3px}.mobile-arena .tactical-copy{gap:0}.mobile-arena .tactical-name{line-height:11px;flex:none}.mobile-arena .tactical-stats{gap:0;line-height:10px;flex:none}.mobile-arena .tactical-state{line-height:10px;min-height:10px;flex:none}
+}
+body:not(.in-battle){padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.mobile-arena .hand-zone:has(#mulligan:not([hidden])) .hand .battle-card .info{display:grid;place-items:center;position:absolute;top:0;right:0;bottom:auto;width:27px;height:29px;min-height:29px;border-radius:0 4px 0 6px;margin:0;background:#0b1a2de8;color:#e2f0ff;font-size:17px}
+.mobile-arena .hand-zone.scrollable-hand .hand-heading>strong::after{content:'SWIPE →';display:block;font-size:8px;letter-spacing:.2px;color:#8aa9c4}
+@media(orientation:landscape) and (max-height:540px){.mobile-arena .hand-zone.scrollable-hand .hand-heading>strong::after{content:'SCROLL ↓';display:inline;margin-left:6px}}

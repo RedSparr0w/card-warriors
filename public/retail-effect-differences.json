@@ -1,0 +1,366 @@
+[
+  {
+    "id": 1082,
+    "old": "buff f 2000 2000",
+    "script": "buff f:other 2000 2000",
+    "oldRequirement": "Blue owned",
+    "requirement": "Blue owned"
+  },
+  {
+    "id": 1085,
+    "old": "buff f 1000 1000",
+    "script": "buff f:other 1000 1000",
+    "requirement": ""
+  },
+  {
+    "id": 1070,
+    "old": "buff f 3000 3000",
+    "script": "buff f:other 3000 3000",
+    "oldRequirement": "Purple Consumed",
+    "requirement": "Purple consumed"
+  },
+  {
+    "id": 1081,
+    "old": "buff f 0 5000",
+    "script": "buff f:other 0 5000",
+    "oldRequirement": "Blue owned",
+    "requirement": "Blue owned"
+  },
+  {
+    "id": 1086,
+    "old": "buff f 2000 2000",
+    "script": "buff f:other 2000 2000",
+    "requirement": ""
+  },
+  {
+    "id": 1101,
+    "old": "hit eo 2000",
+    "script": "hit ao:other 1000",
+    "oldRequirement": "Purple owned",
+    "requirement": "Purple owned"
+  },
+  {
+    "id": 1278,
+    "old": "heal fl 6000",
+    "script": "heal fl 7000",
+    "requirement": ""
+  },
+  {
+    "id": 1034,
+    "old": "hit eo 3000",
+    "script": "hit ao:other 3000",
+    "requirement": ""
+  },
+  {
+    "id": 1059,
+    "old": "heal l 1000",
+    "script": "heal l 4000",
+    "requirement": ""
+  },
+  {
+    "id": 1073,
+    "old": "buff s 8000 0",
+    "script": "buff s 8000 0",
+    "oldRequirement": "Consumes 3 Banked Energy",
+    "requirement": "3 Banked Energy consumed"
+  },
+  {
+    "id": 1097,
+    "old": "hit eo 4000",
+    "script": "hit ao:other 4000",
+    "oldRequirement": "Blue Consumed",
+    "requirement": "Blue consumed"
+  },
+  {
+    "id": 1051,
+    "old": "hit eo 2000",
+    "script": "hit ao:other 2000",
+    "requirement": ""
+  },
+  {
+    "id": 1207,
+    "old": "hit eo 7000",
+    "script": "hit ao 7000",
+    "requirement": ""
+  },
+  {
+    "id": 1004,
+    "old": "heal fl 5000",
+    "script": "heal fl:other 5000",
+    "oldRequirement": "Purple owned",
+    "requirement": "Purple owned"
+  },
+  {
+    "id": 1095,
+    "old": "heal fl 3000",
+    "script": "heal fl:other 3000",
+    "requirement": ""
+  },
+  {
+    "id": 1103,
+    "old": "buff s 6000 6000",
+    "script": "buff s 6000 6000",
+    "oldRequirement": "Consume 3 Banked Energy",
+    "requirement": "3 Banked Energy consumed"
+  },
+  {
+    "id": 1116,
+    "old": "hit eo 3000",
+    "script": "hit ao:other 3000",
+    "requirement": ""
+  },
+  {
+    "id": 1121,
+    "old": "ko a:random",
+    "script": "ko a:other:random",
+    "requirement": ""
+  },
+  {
+    "id": 1003,
+    "old": "buff F 3000 3000",
+    "script": "buff F:other 3000 3000",
+    "oldRequirement": "Blue Blue Blue owned",
+    "requirement": "Blue Blue Blue owned"
+  },
+  {
+    "id": 1075,
+    "old": "buff s 3000 0",
+    "script": "buff s 3000 0",
+    "oldRequirement": "Consume 1 Banked Energy",
+    "requirement": "1 Banked Energy consumed"
+  },
+  {
+    "id": 1094,
+    "old": "buff f 6000 0",
+    "script": "buff f:other 6000 0",
+    "requirement": ""
+  },
+  {
+    "id": 1099,
+    "old": "ko e",
+    "script": "ko e:regular",
+    "oldRequirement": "Purple Green Blue owned",
+    "requirement": "Purple consumed"
+  },
+  {
+    "id": 1102,
+    "old": "hit eo 4000",
+    "script": "hit ao:other 4000",
+    "oldRequirement": "Purple Purple owned",
+    "requirement": "Blue consumed"
+  },
+  {
+    "id": 1106,
+    "old": "hit eo 5000",
+    "script": "hit ao:other 5000",
+    "oldRequirement": "Blue Blue owned",
+    "requirement": "Blue consumed"
+  },
+  {
+    "id": 1122,
+    "old": "ko e",
+    "script": "ko e",
+    "oldRequirement": "Yellow Yellow Green owned",
+    "requirement": "Green consumed"
+  },
+  {
+    "id": 1033,
+    "old": "buff f 5000 5000",
+    "script": "buff f:other 5000 5000",
+    "requirement": ""
+  },
+  {
+    "id": 1012,
+    "old": "buff s 5000 5000",
+    "script": "buff s 5000 5000",
+    "oldRequirement": "Yellow owned",
+    "requirement": "Yellow consumed"
+  },
+  {
+    "id": 1030,
+    "old": "buff s 8000 8000",
+    "script": "buff s 8000 8000",
+    "oldRequirement": "Green Green owned",
+    "requirement": "Green consumed"
+  },
+  {
+    "id": 1111,
+    "old": "ko e",
+    "script": "ko a:other",
+    "requirement": ""
+  },
+  {
+    "id": 1123,
+    "old": "hit eo 4000",
+    "script": "hit ao:other 4000",
+    "oldRequirement": "Blue owned",
+    "requirement": "Blue owned"
+  },
+  {
+    "id": 1057,
+    "old": "ko A",
+    "script": "ko A:other",
+    "oldRequirement": "Purple Blue Green Yellow Consumed",
+    "requirement": "Yellow Green consumed"
+  },
+  {
+    "id": 1104,
+    "old": "buff s 20000 10000",
+    "script": "buff s 20000 10000",
+    "oldRequirement": "Consume 10 Banked Energy",
+    "requirement": "5 Banked Energy consumed"
+  },
+  {
+    "id": 1164,
+    "old": "hit eo 1000",
+    "script": "hit ao:other 1000",
+    "requirement": ""
+  },
+  {
+    "id": 1167,
+    "old": "hit eo 2000",
+    "script": "hit ao:other 2000",
+    "oldRequirement": "Purple owned",
+    "requirement": "Purple owned"
+  },
+  {
+    "id": 1138,
+    "old": "buff f 2000 2000",
+    "script": "buff f:other 2000 2000",
+    "oldRequirement": "Consume 1 Bank Energy",
+    "requirement": "1 Banked Energy consumed"
+  },
+  {
+    "id": 1173,
+    "old": "hit eo 4000",
+    "script": "hit ao:other 4000",
+    "oldRequirement": "Blue Consumed",
+    "requirement": "Blue consumed"
+  },
+  {
+    "id": 1139,
+    "old": "buff s 6000 6000",
+    "script": "buff s 6000 6000",
+    "oldRequirement": "Blue Blue owned",
+    "requirement": "Blue consumed"
+  },
+  {
+    "id": 1169,
+    "old": "hit eo 5000",
+    "script": "hit ao:other 5000",
+    "requirement": ""
+  },
+  {
+    "id": 1172,
+    "old": "ko A:other",
+    "script": "ko A:other",
+    "oldRequirement": "Yellow Yellow Yellow Consumed",
+    "requirement": "Yellow Yellow consumed"
+  },
+  {
+    "id": 1180,
+    "old": "hit eo 5000",
+    "script": "hit ao:other 5000",
+    "requirement": ""
+  },
+  {
+    "id": 1127,
+    "old": "buff F 2000 2000",
+    "script": "buff F:other 2000 2000",
+    "requirement": ""
+  },
+  {
+    "id": 1140,
+    "old": "buff s 10000 0",
+    "script": "buff s 10000 0",
+    "oldRequirement": "Consume 5 Banked Energy",
+    "requirement": "5 Banked Energy consumed"
+  },
+  {
+    "id": 1178,
+    "old": "hit eo 4000",
+    "script": "hit ao:other 4000",
+    "oldRequirement": "Blue Owned",
+    "requirement": "Blue owned"
+  },
+  {
+    "id": 1183,
+    "old": "hit eo 5000",
+    "script": "hit ao:other 5000",
+    "oldRequirement": "Yellow Owned",
+    "requirement": "Yellow owned"
+  },
+  {
+    "id": 1174,
+    "old": "hit eo 7000",
+    "script": "hit ao:other 7000",
+    "oldRequirement": "Yellow Owned",
+    "requirement": "Yellow consumed"
+  },
+  {
+    "id": 1175,
+    "old": "hit eo 5000",
+    "script": "hit ao:other 7000",
+    "oldRequirement": "Blue Blue Owned",
+    "requirement": "Yellow consumed"
+  },
+  {
+    "id": 2041,
+    "old": "heal Fl 4000",
+    "script": "heal Fl:other 4000",
+    "requirement": ""
+  },
+  {
+    "id": 2050,
+    "old": "hit ao 7000",
+    "script": "hit ao 7000",
+    "oldRequirement": "Blue Blue Blue Blue Consumed",
+    "requirement": "Blue Blue consumed"
+  },
+  {
+    "id": 3065,
+    "old": "ko f",
+    "script": "ko f:other",
+    "requirement": ""
+  },
+  {
+    "id": 3055,
+    "old": "hit a 7000",
+    "script": "hit a:other 4000",
+    "oldRequirement": "Goten in your hand",
+    "requirement": "Goten in your hand"
+  },
+  {
+    "id": 3056,
+    "old": "hit E 4000",
+    "script": "hit E:other 4000",
+    "oldRequirement": "Trunks in your hand",
+    "requirement": "Trunks in your hand"
+  },
+  {
+    "id": 3058,
+    "old": "ko a:sp",
+    "script": "ko a:sp:other",
+    "requirement": ""
+  },
+  {
+    "id": 3075,
+    "old": "ko A",
+    "script": "ko A:other",
+    "oldRequirement": "Purple Green Consumed",
+    "requirement": "Green Purple owned"
+  },
+  {
+    "id": 3089,
+    "old": "heal l 12000",
+    "script": "heal l 14000",
+    "requirement": ""
+  },
+  {
+    "id": 3030,
+    "old": "hit eo:random 9000",
+    "script": "hit eo:random 7000",
+    "oldRequirement": "Blue Blue Blue Consumed",
+    "requirement": "Blue consumed"
+  }
+]
