@@ -1,6 +1,6 @@
 {
   "name": "card-warriors-fan-arena",
-  "version": "0.33.0",
+  "version": "0.34.0",
   "private": true,
   "scripts": {
     "start": "node src/server.js",
