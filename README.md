@@ -1,6 +1,6 @@
 # Dragon Ball Card Warriors — fan arena
 
-Unofficial recreation of Card Warriors using a Node.js rules server and a responsive browser client. Version 0.34 uses the extracted economy tables and refreshes the vending machine.
+Unofficial recreation of Card Warriors using a Node.js rules server and a responsive browser client. Version 0.35 adds grouped missions, a daily reward programme and redesigned battle results. Pack probabilities, purchase costs and card rewards still use the extracted economy tables.
 
 ## Install or upgrade
 
@@ -79,3 +79,14 @@ The recreation includes recovered retail parameters and reconstructed mechanics.
 - Per-card crafting costs now use `retailGenerateCost`; zero-cost basic cards are not craftable. Drawn copies beyond three remain owned instead of automatically becoming CP; three-copy deck/crafting constraints still apply. Dismantling uses extracted values and restrictions. No retroactive reconstruction of previously salvaged cards.
 - Volume tabs, explicit ticket balances, quantity selection, animated foil pack illustrations, rarity-specific glow/particles, progressive reveal and persistent latest-purchase receipt. Existing saved profile/deck state and PWA art cache are retained.
 - Compose port mapping: `${HOST_PORT:-8080}:8080`.
+
+## Version 0.35 — missions and battle presentation
+
+- All 1,244 standalone milestones are exposed in 58 tracks, with track completion, current milestone progress, status/category/search filters and complete milestone details. A single server-side Claim All request grants every earned unclaimed permanent or daily mission, including later milestones already achieved. Claims remain idempotent. The 255 missions tied to the main Kakarot game are excluded; their triggering data is not available in this standalone game.
+- The 213 non-equippable icon mission rewards are replaced by the same quantity of standard Card Pack Tickets, and the 364 non-equippable title mission rewards by 500 coins per reward unit. These exchange values are custom by design; all other permanent mission rewards remain as extracted. Existing claimed rewards and earned inventory are not changed or reissued.
+- Two fixed daily objectives and three rotating objectives from 46 variants refresh at 00:00 UTC. Progress comes from eligible completed battles (round 3 or later, no concessions, no tutorials). Daily rewards are 200/300 coins for the fixed objectives and 250 coins or one standard pack ticket for the rotating objectives. Login rewards grant one standard pack ticket each of days 1–6 and one premium pack ticket on day 7. Consecutive-day check-ins repeat the cycle; missing a UTC day resets it. Unclaimed daily mission rewards expire at reset. The daily programme is a new standalone addition, not an extracted economy table.
+- Match receipts persist earned XP, level before/after, newly achieved missions, and available battle statistics. The animated results screen shows this server receipt and can be dismissed/reopened without accidentally reappearing on ordinary board renders. Older match receipts may not contain these statistics.
+- Improved mobile hand alignment, active-turn colour treatment, energy displays and attack/summon feedback. The existing touch battlefield and tutorial route remain intact. No intended rules changes.
+- PWA shell v35 includes the new mission/results assets. `HOST_PORT` Compose override is unchanged.
+
+Validation: 22 routine regression suites passed, including synthetic maximum-progress coverage for every standalone mission, bulk claim idempotency, reward substitutions, login streaks, match metrics and PWA caching. The final mission, reward claim, board and result layouts passed Chromium fixtures at 1440×900, 390×844 and 375×667. The first 844×390 run passed; the final landscape retest timed out. Results visuals used a populated receipt fixture, not a complete played-out match. Native iOS, Docker image build and optional pacing tests were not performed.

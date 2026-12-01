@@ -1,6 +1,6 @@
 {
   "name": "card-warriors-fan-arena",
-  "version": "0.34.0",
+  "version": "0.35.0",
   "private": true,
   "scripts": {
     "start": "node src/server.js",
@@ -28,7 +28,8 @@
     "test:deck-drafts": "node tests/deck-drafts-test.js",
     "test:all": "node tests/run-all.js",
     "test:layout": "node tests/layout-test.js",
-    "test:themes": "node tests/themes-test.js"
+    "test:themes": "node tests/themes-test.js",
+    "test:missions": "node tests/missions-test.js"
   },
   "engines": {
     "node": ">=22"
