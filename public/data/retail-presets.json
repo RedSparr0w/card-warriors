@@ -1,7 +1,7 @@
 [
   {
-    "name": "Retail • Basic Speed Deck",
-    "description": "The second original default deck.",
+    "name": "Basic Speed Deck",
+    "description": "The second starter deck.",
     "main": [
       1026,
       1026,
@@ -38,7 +38,7 @@
     ]
   },
   {
-    "name": "Retail • Basic Speed Deck",
+    "name": "Basic Speed Deck",
     "description": "This speedy deck specializes in bringing out a bunch of low-cost, powerful character cards to pummel the opponent and reduce their leader's HP to zero before they have a chance to defend themselves. If you want to overwhelm your opponent and win the match as fast as you can, then this is the deck for you!\nThis deck contains only basic cards, so you can build it right from the start of the game.",
     "main": [
       1026,
@@ -76,7 +76,7 @@
     ]
   },
   {
-    "name": "Retail • Basic Balanced Deck",
+    "name": "Basic Balanced Deck",
     "description": "This balanced deck has no shortage of character cards with various costs. When the moment's right, unleash the mighty \"Goku (Super Saiyan)\" card and use his \"All-Out Kamehameha\" to deal massive damage. If you store at least three types of symbols, Goku's power will skyrocket to 15,000!\nThis deck contains only basic cards, so you can build it right from the start of the game.",
     "main": [
       1089,
@@ -114,7 +114,7 @@
     ]
   },
   {
-    "name": "Retail • Special Rapid-Fire Deck",
+    "name": "Special Rapid-Fire Deck",
     "description": "This powerful deck makes use of SP character cards with a cost of 3 to dominate the opponent. By using \"Earth's Mightiest Assemble!\" and \"Dream Team,\" you can bring out a bunch of SP characters and beat the opponent's leader down in a flash. If they use the Guard effect to bolster their defense, \"Parting Words\" can be used to attack the opponent's leader directly, rendering the effect moot!\nThis deck cannot be built using only basic cards.",
     "main": [
       1009,
@@ -152,7 +152,7 @@
     ]
   },
   {
-    "name": "Retail • Gohan, Goten & Trunks Deck",
+    "name": "Gohan, Goten & Trunks Deck",
     "description": "A deck that relies on returning Gohan and others to your hand to play the high-damaging SP card \"Gohan, Goten & Trunks: Earth's Defenders.\" Use event cards and Guard to hold out until you can play the Saiyan trio and dominate!\nThis deck cannot be built using only basic cards.",
     "main": [
       1026,
@@ -190,7 +190,7 @@
     ]
   },
   {
-    "name": "Retail • Total Destruction Deck",
+    "name": "Total Destruction Deck",
     "description": "This deck focuses on putting the pressure on your opponent by taking out their characters one after another. If your opponent has a lot of characters out, use \"Vegeta: New Battle Suit\" to obliterate them all! Before you can do that though, you can use \"The Battle for Earth\" to make use of SP characters to defend yourself and wait for the chance to strike!\nThis deck cannot be built using only basic cards.",
     "main": [
       3003,
@@ -228,7 +228,7 @@
     ]
   },
   {
-    "name": "Retail • Legendary Saiyan Deck",
+    "name": "Legendary Saiyan Deck",
     "description": "A deck that makes use of a variety of Saiyans and their awesome power. Cards like \"Goku: Passing the Torch\" and \"Gohan (Teen, Super Saiyan 2): Gohan Means Business\" damage the opponent and increase the number of cards in your hand. Once you've stored enough symbols, use them to summon more Saiyans from your SP deck.\nThis deck cannot be built using only basic cards.",
     "main": [
       1008,
@@ -266,7 +266,7 @@
     ]
   },
   {
-    "name": "Retail • Galactic Emperor Deck",
+    "name": "Galactic Emperor Deck",
     "description": "A Frieza-themed deck that specializes in lengthier battles. The more Frieza cards you have in your graveyard, the stronger this deck becomes. Use \"Frieza (1st Form): The Emperor Arrives\" to send Frieza cards to your graveyard and power up the emperor to his final form. Send enough Frieza cards to the graveyard to reign supreme and become nearly untouchable in the final phase of the battle!\nThis deck cannot be built using only basic cards.",
     "main": [
       1055,
@@ -304,7 +304,7 @@
     ]
   },
   {
-    "name": "Retail • Terrifying Android Deck",
+    "name": "Terrifying Android Deck",
     "description": "A combo deck that aims to bring Cell in right away. To bring \"Cell (Perfect): Perfect Attack\" into play, you'll need to absorb Androids 17 and 18 on your side of the field. Gather the two androids as fast as you can to ensure Cell can dominate!\nThis deck cannot be built using only basic cards.",
     "main": [
       1062,
@@ -342,7 +342,7 @@
     ]
   },
   {
-    "name": "Retail • The Majin and the Prince Deck",
+    "name": "The Majin and the Prince Deck",
     "description": "A combo deck that focuses on Majin Buu and Vegeta. \"Buying Time\" increases Vegeta and Majin Buu's power if they're on the field and allows them to tip the scales of battle in their favor. Unlock your bank when using \"Buying Time\" to bring both Buu and Vegeta out right away. If things are looking grim, you can use \"Vegeta (Majin): Explosive Rage\" to KO all characters and make a huge comeback!\nThis deck cannot be built using only basic cards.",
     "main": [
       1074,
@@ -380,7 +380,7 @@
     ]
   },
   {
-    "name": "Retail • Ultimate Warrior Deck",
+    "name": "Ultimate Warrior Deck",
     "description": "A deck that centers around Vegito and excels at both offense and defense. \"Vegito (Super Saiyan): Potara Fusion\" can only stick around for 1 turn, but it's insanely powerful. Use it to take control of the battle and force your opponent into submission with a deadly combo!\nThis deck cannot be built using only basic cards.",
     "main": [
       3007,
@@ -418,7 +418,7 @@
     ]
   },
   {
-    "name": "Retail • Pure Majin Deck",
+    "name": "Pure Majin Deck",
     "description": "A deck centered around Majin Buu. All of the different Buus in this deck increase in power if your energy limit is at 7 or higher. Focus on increasing your energy limit so you can power up and dominate! If you store your energy as you increase the limit, you can activate powerful effects, allowing you to score a critical comeback! This makes choosing whether you store energy or spend it a crucial part of this deck's strategy.\nThis deck cannot be built using only basic cards.",
     "main": [
       3019,
@@ -456,7 +456,7 @@
     ]
   },
   {
-    "name": "Retail • Problem Children Deck",
+    "name": "Problem Children Deck",
     "description": "A deck that makes heavy use of androids and Surge. The star of this deck is an extremely strong Cell card with the powerful Surge effect, which activates after a specific number of turns. Withstand attacks from your opponent until you can activate Surge and unleash hell upon them!\nThis deck cannot be built using only basic cards.",
     "main": [
       3014,
@@ -494,7 +494,7 @@
     ]
   },
   {
-    "name": "Retail • Fusion Deck",
+    "name": "Fusion Deck",
     "description": "A deck built around Gotenks and event cards. This deck contains powerful event cards that can only be used when Gotenks is on the field, so the key to dominating is fusing into Gotenks as soon as possible and taking advantage of his \"Super Ghost Kamikaze Attack!\" and \"Rapid-Fire Super Donuts!\" attacks!\nThis deck cannot be built using only basic cards.",
     "main": [
       2009,

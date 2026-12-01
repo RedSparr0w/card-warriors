@@ -8,7 +8,7 @@ const suites=[
  'journey-test.js','intel-test.js','campaign-decks-test.js','starter-test.js',
  'challenges-test.js','tutorials-test.js','retail-test.js','retail-progression-test.js',
  'pwa-test.js','deck-drafts-test.js','integration.js','solo-integration.js',
- 'restart-test.js','tutorial-integration.js','layout-test.js'
+ 'restart-test.js','tutorial-integration.js','themes-test.js','layout-test.js'
 ];
 if(process.argv.includes('--pacing'))suites.push('pacing-test.js');
 let passed=0,failed=[];

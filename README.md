@@ -1,6 +1,6 @@
 # Dragon Ball Card Warriors — fan arena
 
-Unofficial recreation of Card Warriors using a Node.js rules server and a responsive browser client. Version 0.32 reorganises the project without changing gameplay, saved decks or progression.
+Unofficial recreation of Card Warriors using a Node.js rules server and a responsive browser client. Version 0.33 unifies training, refreshes the profile interface, and adds unlockable app-wide themes.
 
 ## Install or upgrade
 
@@ -62,3 +62,12 @@ Only `src/`, `public/`, `package.json` and the compatibility launcher are copied
 - [Release history](docs/history/RELEASE-NOTES.md)
 
 The recreation includes recovered retail parameters and reconstructed mechanics. It is not an official game or an exact port of the original executable. See the reference notes for known limitations.
+
+## Version 0.33
+
+- Training includes the 50 opponents and four tutorial battles. Removed the custom campaign and sandbox from the UI and disabled new sessions for those modes; their saved progress and legacy match settlement code are retained for migration/history. Quick matches, Random Battle and multiplayer remain.
+- Training portraits use matching card illustrations for 42 opponents; eight characters lack matching artwork in the available library and have named initials instead. Strategy and reward details open in a separate dialog.
+- Profile tabs: Overview, Themes, Settings, Account. The Battle Level is the primary level display. Account login, deck backup, recovery and offline storage remain available.
+- 16 app-wide themes (10 dark, 6 light), with Midnight Dojo and Cloud Palace unlocked initially. Other themes unlock from designated training victories or matching earned background rewards. Theme selection is validated and stored server-side, with the cached profile used offline. Existing background rewards map to themes without deleting inventory IDs. Legacy unlocked mat choices are migrated; sleeve rewards remain recorded as commemorative inventory, with no equipping UI.
+- Theme unlock thresholds and palettes are new design choices. All existing background IDs map to a theme. No changes to pack rates, card rules, deck lists, or existing balances.
+- The 20 routine regression suites passed; added a dedicated theme/portrait/migration test. Chromium fixture checks at 1440×900, 390×844 and 375×667 passed for training, details, profile, theme selection and editor. Native iOS Safari and Docker builds were not tested.

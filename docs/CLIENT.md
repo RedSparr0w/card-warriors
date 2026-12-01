@@ -20,3 +20,6 @@ Keep `sw.js` and `manifest.webmanifest` at the web root. The worker precaches th
 When modifying the frontend for a release, update the version query strings in `index.html`, the shell cache version and matching URLs in `sw.js`. Check `npm run test:pwa` and `npm run test:layout`. The server retains aliases for pre-v0.32 static paths to help older cached clients transition.
 
 Browsers may evict storage or terminate the PWA. Persisted navigation and battle recovery mitigate reloads but do not guarantee indefinite offline storage. Native Safari behaviour still needs device testing.
+
+## Appearance
+`public/css/themes.css` defines the app-wide palettes and training/profile layouts. `public/js/profile-ui.js` renders theme choices, synchronises the selected theme and groups account/settings pages. `src/themes.js` is authoritative for unlocks and migration. All styles and UI modules are included in the versioned offline cache.
