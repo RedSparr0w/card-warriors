@@ -1,0 +1,12 @@
+services:
+  card-warriors:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - cw_progression:/app/data
+      - ./public/images/cards:/app/public/images/cards:ro
+    restart: unless-stopped
+
+volumes:
+  cw_progression:

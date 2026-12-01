@@ -1,0 +1,67 @@
+{
+  "3": {
+    "ConfigNo": 3,
+    "ConfigValue": 3,
+    "Comment": "初期手札枚数（先攻）"
+  },
+  "4": {
+    "ConfigNo": 4,
+    "ConfigValue": 4,
+    "Comment": "初期手札枚数（後攻）"
+  },
+  "5": {
+    "ConfigNo": 5,
+    "ConfigValue": 999999999,
+    "Comment": "マリガン時間（秒）"
+  },
+  "6": {
+    "ConfigNo": 6,
+    "ConfigValue": 30000,
+    "Comment": "初期リーダーHP"
+  },
+  "7": {
+    "ConfigNo": 7,
+    "ConfigValue": 0,
+    "Comment": "初期バンク（先攻）"
+  },
+  "8": {
+    "ConfigNo": 8,
+    "ConfigValue": 2,
+    "Comment": "初期バンク（後攻）"
+  },
+  "9": {
+    "ConfigNo": 9,
+    "ConfigValue": 0,
+    "Comment": "初期エネルギー（先攻）"
+  },
+  "10": {
+    "ConfigNo": 10,
+    "ConfigValue": 0,
+    "Comment": "初期エネルギー（後攻）"
+  },
+  "11": {
+    "ConfigNo": 11,
+    "ConfigValue": 10,
+    "Comment": "エネルギー上限"
+  },
+  "12": {
+    "ConfigNo": 12,
+    "ConfigValue": 99,
+    "Comment": "バンク上限"
+  },
+  "13": {
+    "ConfigNo": 13,
+    "ConfigValue": 10,
+    "Comment": "手札枚数上限"
+  },
+  "14": {
+    "ConfigNo": 14,
+    "ConfigValue": 6,
+    "Comment": "場札枚数上限"
+  },
+  "15": {
+    "ConfigNo": 15,
+    "ConfigValue": 99,
+    "Comment": "エネルギー開放バンク上限"
+  }
+}

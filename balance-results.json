@@ -1,0 +1,180 @@
+{
+  "matchesPerPair": 40,
+  "results": [
+    {
+      "deck": "Basic Set starter",
+      "opponent": "Basic Set starter",
+      "wins": 19,
+      "losses": 21,
+      "unresolved": 0
+    },
+    {
+      "deck": "Basic Set starter",
+      "opponent": "Android 8",
+      "wins": 31,
+      "losses": 9,
+      "unresolved": 0
+    },
+    {
+      "deck": "Basic Set starter",
+      "opponent": "Ginyu Force",
+      "wins": 7,
+      "losses": 33,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous starter",
+      "opponent": "Android 8",
+      "wins": 35,
+      "losses": 5,
+      "unresolved": 0
+    },
+    {
+      "deck": "Basic Set starter",
+      "opponent": "Cell Saga",
+      "wins": 10,
+      "losses": 30,
+      "unresolved": 0
+    },
+    {
+      "deck": "Basic Set starter",
+      "opponent": "Android 18",
+      "wins": 8,
+      "losses": 32,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous starter",
+      "opponent": "Basic Set starter",
+      "wins": 36,
+      "losses": 4,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous starter",
+      "opponent": "Ginyu Force",
+      "wins": 19,
+      "losses": 21,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous starter",
+      "opponent": "Cell Saga",
+      "wins": 12,
+      "losses": 28,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous starter",
+      "opponent": "Android 18",
+      "wins": 14,
+      "losses": 26,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Training",
+      "opponent": "Android 8",
+      "wins": 33,
+      "losses": 7,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Training",
+      "opponent": "Basic Set starter",
+      "wins": 23,
+      "losses": 17,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Training",
+      "opponent": "Ginyu Force",
+      "wins": 16,
+      "losses": 24,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Training",
+      "opponent": "Android 18",
+      "wins": 14,
+      "losses": 26,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Training",
+      "opponent": "Cell Saga",
+      "wins": 18,
+      "losses": 22,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Saga",
+      "opponent": "Android 8",
+      "wins": 34,
+      "losses": 6,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Saga",
+      "opponent": "Basic Set starter",
+      "wins": 28,
+      "losses": 12,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Saga",
+      "opponent": "Cell Saga",
+      "wins": 18,
+      "losses": 22,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous Saga Frieza",
+      "opponent": "Android 8",
+      "wins": 32,
+      "losses": 8,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Saga",
+      "opponent": "Ginyu Force",
+      "wins": 25,
+      "losses": 15,
+      "unresolved": 0
+    },
+    {
+      "deck": "Frieza Saga",
+      "opponent": "Android 18",
+      "wins": 10,
+      "losses": 30,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous Saga Frieza",
+      "opponent": "Basic Set starter",
+      "wins": 24,
+      "losses": 16,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous Saga Frieza",
+      "opponent": "Ginyu Force",
+      "wins": 9,
+      "losses": 31,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous Saga Frieza",
+      "opponent": "Android 18",
+      "wins": 9,
+      "losses": 31,
+      "unresolved": 0
+    },
+    {
+      "deck": "Previous Saga Frieza",
+      "opponent": "Cell Saga",
+      "wins": 8,
+      "losses": 32,
+      "unresolved": 0
+    }
+  ]
+}

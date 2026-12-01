@@ -1,0 +1,29 @@
+{
+  "name": "card-warriors-fan-arena",
+  "version": "0.25.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "test:integration": "node integration.js",
+    "test:ai": "node ai-test.js",
+    "test:solo": "node solo-integration.js",
+    "test:presets": "node preset-test.js",
+    "test:pacing": "node pacing-test.js",
+    "test:revision": "node revision-test.js",
+    "test:progression": "node progression-test.js",
+    "test:journey": "node journey-test.js",
+    "test:intel": "node intel-test.js",
+    "test:restart": "node restart-test.js",
+    "test:campaign-decks": "node campaign-decks-test.js",
+    "tournament": "node tournament.js",
+    "test:starter": "node starter-test.js",
+    "tournament:balance": "node balance-test.js",
+    "test:challenges": "node challenges-test.js",
+    "test:tutorials": "node tutorials-test.js",
+    "test:tutorial-integration": "node tutorial-integration.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
