@@ -7,7 +7,7 @@ function renderPackReviewLink(){openedPack=profile?.lastPack?.pulls||[];let el=$
 function openPackDialog(){if(!openedPack.length)return;packMode='opening';renderPackDialog();if(!$('packDialog').open)$('packDialog').showModal();$('packNext')?.focus({preventScroll:true})}
 function closePackDialog(){if($('packDialog').open)$('packDialog').close()}
 function reviewPack(){if(!openedPack.length)return;packRevealCount=openedPack.length;packMode='summary';renderPackDialog();if(!$('packDialog').open)$('packDialog').showModal()}
-function revealNextCard(){if(packRevealCount>=openedPack.length){reviewPack();return}packMode='opening';packRevealCount++;renderPackDialog();if(typeof tone==='function')tone('summon');$('packNext')?.focus({preventScroll:true})}
+function revealNextCard(){if(packRevealCount>=openedPack.length){reviewPack();return}packMode='opening';packRevealCount++;renderPackDialog();if(typeof tone==='function')tone(by[openedPack[packRevealCount-1]?.id]?.rarity>=3?'special':'summon');$('packNext')?.focus({preventScroll:true})}
 function revealAllCards(){reviewPack()}
 function clearPackReveal(){closePackDialog()}
 function renderPackDialog(){let n=openedPack.length;if(!n)return;let count=packRevealCount,summary=packMode==='summary',last=count?openedPack[count-1]:null,c=last?by[last.id]:null,body=$('packModalBody');$('packTitle').textContent=summary?'Pack results':'Pack opening';

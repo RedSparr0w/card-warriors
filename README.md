@@ -1,6 +1,6 @@
 # Dragon Ball Card Warriors — fan arena
 
-Unofficial recreation of Card Warriors using a Node.js rules server and a responsive browser client. Version 0.35 adds grouped missions, a daily reward programme and redesigned battle results. Pack probabilities, purchase costs and card rewards still use the extracted economy tables.
+Unofficial recreation of Card Warriors using a Node.js rules server and a responsive browser client. Version 0.36 adds anime-inspired battle effects, a new tournament hub, replay playback and refined card inspection. Pack probabilities, purchase costs and card rewards still use the extracted economy tables.
 
 ## Install or upgrade
 
@@ -90,3 +90,14 @@ The recreation includes recovered retail parameters and reconstructed mechanics.
 - PWA shell v35 includes the new mission/results assets. `HOST_PORT` Compose override is unchanged.
 
 Validation: 22 routine regression suites passed, including synthetic maximum-progress coverage for every standalone mission, bulk claim idempotency, reward substitutions, login streaks, match metrics and PWA caching. The final mission, reward claim, board and result layouts passed Chromium fixtures at 1440×900, 390×844 and 375×667. The first 844×390 run passed; the final landscape retest timed out. Results visuals used a populated receipt fixture, not a complete played-out match. Native iOS, Docker image build and optional pacing tests were not performed.
+
+## v0.36 — Visual effects and replay playback
+
+- A bounded, device-pixel-ratio-capped canvas renders charged ki beams for leader attacks, quick strike streaks for fighter attacks, impact sparks, power-up/summon auras and Negate Damage rings. The colours derive from the visible card's symbol or character group. These are stylised visualizations, not a recreation of exact named moves. The layer is pointer-transparent and stops on leaving a match, hiding the app or changing viewport size.
+- Regular summons stay on the field; SP cards receive a short animated introduction. Final attack animations can finish before the battle-results overlay opens. All match rules, actions, reward receipts and AI timing remain server-authoritative.
+- Profile → Settings → Battle visual effects allows Full, Reduced or Off. The system reduced-motion preference also disables the canvas and SP cinematics. Essential damage/healing values and tutorial guidance remain visible. Synthesised sound cues are still opt-in and volume controlled.
+- The Play hub uses existing Goku, Super Saiyan 3 Goku and Vegeta artwork. Card inspection uses rarity framing. Pack reveals and training panels receive extra visual accents.
+- Profile → Overview → Recent battles provides snapshot playback at 0.5×, 1×, 2× or 4×, action seeking, visible fields and action/log context. Recorded actions are shown without reconstructing unrevealed cards. Replays only contain the historical snapshots already retained by the server.
+- The v36 PWA shell includes the new effect module, stylesheet and three menu illustrations. Existing collections, deck drafts, saves, mission rewards and Compose host-port configuration are unchanged.
+
+Validation: all 22 routine suites passed across the consolidated run and targeted reruns. The service-worker test now accounts for menu art pre-cached with the shell; the Random Battle assertion uses the server-loaded profile rather than an unsaved local fixture. Chromium fixture checks at 1440×900, 390×844 and 844×390 covered menu and card inspection, replay controls, both attacks, SP cinematic, full/reduced/off preferences, and finishing-hit results delay. Direct browser navigation was blocked in the test environment, so the interface fixture uses the real frontend and a local HTTP API bridge, with controlled snapshot transitions to exercise the visuals. Native Safari, real-device performance, audio playback and Docker image builds were not verified. The optional timing-sensitive pacing suite was not run.

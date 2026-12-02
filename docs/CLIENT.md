@@ -23,3 +23,9 @@ Browsers may evict storage or terminate the PWA. Persisted navigation and battle
 
 ## Appearance
 `public/css/themes.css` defines the app-wide palettes and training/profile layouts. `public/js/profile-ui.js` renders theme choices, synchronises the selected theme and groups account/settings pages. `src/themes.js` is authoritative for unlocks and migration. All styles and UI modules are included in the versioned offline cache.
+
+### Visual effects (v0.36)
+
+`public/js/arena-fx.js` consumes consecutive public match snapshots and the pre-render attack geometry. It renders only cosmetic motion on a pointer-transparent canvas; it does not send actions, modify match state, access private hands, or wait for effects before allowing valid moves. Up to eight effect bursts can coexist, pixel density is capped at 1.5, and the animation loop stops when no effects remain. Regular characters animate locally; special characters can trigger the bounded SP cinematic queue in `upgrade.js`. `battle-results.js` delays the initial results overlay after a finishing attack by at most 680ms when full effects are enabled; reward receipt handling remains unchanged.
+
+Battle effect quality is stored locally with audio preferences. System reduced motion suppresses the full canvas and SP cinematic. The replay viewer reads persisted public frames and stops playback on navigation, tab hiding, the last frame or switching out of the profile overview. Its speed controls affect presentation only.
