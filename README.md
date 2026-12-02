@@ -1,6 +1,6 @@
 # Dragon Ball Card Warriors — fan arena
 
-Unofficial recreation of Card Warriors using a Node.js rules server and a responsive browser client. Version 0.36 adds anime-inspired battle effects, a new tournament hub, replay playback and refined card inspection. Pack probabilities, purchase costs and card rewards still use the extracted economy tables.
+Unofficial recreation of Card Warriors using a Node.js rules server and a responsive browser client. Version 0.37 adds persistent battlefield ability indicators, themed in-game dialogs and clearer account creation and sign-in status. Pack probabilities, purchase costs and card rewards still use the extracted economy tables.
 
 ## Install or upgrade
 
@@ -101,3 +101,10 @@ Validation: 22 routine regression suites passed, including synthetic maximum-pro
 - The v36 PWA shell includes the new effect module, stylesheet and three menu illustrations. Existing collections, deck drafts, saves, mission rewards and Compose host-port configuration are unchanged.
 
 Validation: all 22 routine suites passed across the consolidated run and targeted reruns. The service-worker test now accounts for menu art pre-cached with the shell; the Random Battle assertion uses the server-loaded profile rather than an unsaved local fixture. Chromium fixture checks at 1440×900, 390×844 and 844×390 covered menu and card inspection, replay controls, both attacks, SP cinematic, full/reduced/off preferences, and finishing-hit results delay. Direct browser navigation was blocked in the test environment, so the interface fixture uses the real frontend and a local HTTP API bridge, with controlled snapshot transitions to exercise the visuals. Native Safari, real-device performance, audio playback and Docker image builds were not verified. The optional timing-sensitive pacing suite was not run.
+
+## v0.37 — Active abilities and accounts
+
+- Persistent field auras and labelled ability badges use the live unit abilities returned by the server. Guard has a blue shield border; Swift, Rush, Piercing Strike, Overpower, Natural Recovery, Negate Damage, restrictions and stat modifiers have distinct indicators. Secondary effects are shown as icons and counts. Static indicators remain in Reduced and Off modes.
+- In-game dialogs replace browser confirmations and prompts for conceding, deck clearing/deletion, deck backups, card dismantling, account switching and recovery keys. The browser/OS-controlled PWA install prompt remains platform-native.
+- Account creation retains the guest profile and adds a username/password, with validation and password confirmation. The account tab and profile overview report server-verified account identity; sign in to a different account using the same credentials. Cross-device deck backup remains explicit, and switching profiles leaves local deck drafts intact. Recovery keys are displayed in a private modal and removed from its input on close.
+- Existing accounts, recovery keys, progression and collections are unchanged. The service worker shell is version 37.
